@@ -14,8 +14,8 @@ I'm a Information Systems Engineering graduate with experience in system develop
 ## GitHub Stat 🌟
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=USERNAME_AWAK&show_icons=true&theme=radical&include_all_commits=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME_AWAK&layout=compact&theme=radical" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=DanielFarhanYunus&show_icons=true&theme=radical&include_all_commits=true" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielFarhanYunus&layout=compact&theme=radical" />
 </p>
 
 <picture>
