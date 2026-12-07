@@ -1,8 +1,8 @@
 ## About Me 🗿
 
-Hi, my name is Muhammad Daniel Farhan bin Ahmad Yuns!
+Hi, my name is Muhammad Daniel Farhan bin Ahmad Yunus!
 
-I'm a Information Systems Engineering graduate with experience in system development and requirement analysis.
+I'm an Information Systems Engineering graduate with experience in system development and requirement analysis.
 
 ## Tech Stack 🛠️
 
@@ -14,8 +14,7 @@ I'm a Information Systems Engineering graduate with experience in system develop
 ## GitHub Stat 🌟
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=DanielFarhanYunus&show_icons=true&theme=radical&include_all_commits=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielFarhanYunus&layout=compact&theme=radical" />
+  <img src="https://streak-stats.demolab.com?user=DanielFarhanYunus&theme=radical" alt="GitHub Streak" />
 </p>
 
 <picture>
